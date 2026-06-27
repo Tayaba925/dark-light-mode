@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyCompany — Dark/Light Mode</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="navbar" id="top">
+    <div class="navbar__logo">MyCompany</div>
+    <div class="navbar__right">
+      <!-- Theme toggle button -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <span class="theme-toggle__icon" id="themeIcon">🌙</span>
+        <span class="theme-toggle__label" id="themeLabel">Dark</span>
+      </button>
+      <button class="navbar__toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <nav class="navbar__menu" id="navMenu">
+      <a href="#hero">Home</a>
+      <a href="#features">Services</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Building Digital Products That Work</h1>
+        <p class="hero__subtitle">We design and develop websites, apps, and tools for businesses ready to grow online.</p>
+        <a href="#contact" class="btn btn--primary">Get Started</a>
+      </div>
+    </section>
+
+    <!-- FEATURES / SERVICES SECTION -->
+    <section id="features" class="features">
+      <h2 class="section-title">What We Offer</h2>
+      <div class="features__grid">
+        <div class="card">
+          <div class="card__icon">🌐</div>
+          <h3 class="card__title">Web Development</h3>
+          <p class="card__text">Custom websites built with clean, scalable code that performs on every device.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">🎨</div>
+          <h3 class="card__title">UI/UX Design</h3>
+          <p class="card__text">Interfaces that are simple, intuitive, and on-brand for your business.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">🎬</div>
+          <h3 class="card__title">Video Editing</h3>
+          <p class="card__text">Motion graphics and polished edits that hold attention and convert viewers.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">⚙️</div>
+          <h3 class="card__title">Backend Systems</h3>
+          <p class="card__text">Databases and APIs that keep your products running reliably behind the scenes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT PREVIEW SECTION -->
+    <section id="about" class="about">
+      <div class="about__content">
+        <p class="section-eyebrow">// who we are</p>
+        <h2 class="section-title about__title">Built by developers, for real products</h2>
+        <p class="about__text">We are a remote-first team of developers, designers, and creators building digital products for businesses worldwide. Clean code, honest timelines, real results — no fluff.</p>
+        <a href="#contact" class="btn btn--primary">Work With Us</a>
+      </div>
+      <div class="about__image">
+        <img src="https://picsum.photos/seed/aboutteam/600/400" alt="Our team working together">
+      </div>
+    </section>
+
+    <!-- PORTFOLIO PREVIEW SECTION -->
+    <section id="portfolio" class="portfolio">
+      <h2 class="section-title">Our Work</h2>
+      <div class="portfolio__grid">
+        <div class="card portfolio__card">
+          <img src="https://picsum.photos/seed/proj1/400/250" alt="Hero Slider Portfolio project">
+          <div class="portfolio__card-body">
+            <h3 class="card__title">Hero Slider Portfolio</h3>
+            <p class="card__text">A dynamic animated carousel built with vanilla JavaScript and CSS transitions.</p>
+            <a href="https://tayaba925.github.io/hero-slider-portfolio/" target="_blank" class="btn btn--outline">View Project</a>
+          </div>
+        </div>
+        <div class="card portfolio__card">
+          <img src="https://picsum.photos/seed/backend22/400/250" alt="Team Management System project">
+          <div class="portfolio__card-body">
+            <h3 class="card__title">Team Management System</h3>
+            <p class="card__text">Full-stack app with Node.js, Express and SQLite — admin panel included.</p>
+            <a href="https://about-page-team-management-production.up.railway.app" target="_blank" class="btn btn--outline">View Project</a>
+          </div>
+        </div>
+        <div class="card portfolio__card">
+          <img src="https://picsum.photos/seed/layout33/400/250" alt="Responsive Layout project">
+          <div class="portfolio__card-body">
+            <h3 class="card__title">Responsive Layout</h3>
+            <p class="card__text">Mobile-first multi-section webpage using Flexbox and CSS Grid.</p>
+            <a href="https://tayaba925.github.io/responsive-layout/" target="_blank" class="btn btn--outline">View Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA SECTION -->
+    <section id="contact" class="contact">
+      <h2 class="section-title">Ready to Work Together?</h2>
+      <p class="contact__text">Have a project in mind? Let's talk about it and build something great.</p>
+      <a href="mailto:tayabafast@gmail.com" class="btn btn--white">Get In Touch</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">MyCompany</p>
+      <nav class="footer__nav">
+        <a href="#hero">Home</a>
+        <a href="#features">Services</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 MyCompany. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
