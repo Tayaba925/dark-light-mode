@@ -4,7 +4,7 @@ A responsive multi-section webpage with a persistent dark/light mode toggle.
 
 ## Live Demo
 
-> [Add your GitHub Pages link here]
+> https://tayaba925.github.io/dark-light-mode/
 
 ## Features
 
